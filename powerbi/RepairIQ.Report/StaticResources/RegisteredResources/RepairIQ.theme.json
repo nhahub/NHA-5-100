@@ -1,0 +1,46 @@
+{
+  "name": "RepairIQ Industrial",
+  "dataColors": [
+    "#4CDBED",
+    "#5D92FF",
+    "#FFB25B",
+    "#FF7786",
+    "#B393FF",
+    "#71D4A6",
+    "#8499B2",
+    "#FFD085"
+  ],
+  "good": "#4CDBED",
+  "neutral": "#FFB25B",
+  "bad": "#FF7786",
+  "background": "#091424",
+  "foreground": "#EAF3FC",
+  "tableAccent": "#4CDBED",
+  "firstLevelElements": "#EAF3FC",
+  "secondLevelElements": "#9DB1C8",
+  "thirdLevelElements": "#29435C",
+  "fourthLevelElements": "#536E8B",
+  "secondaryBackground": "#112238",
+  "textClasses": {
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#9DB1C8",
+      "fontSize": 11
+    },
+    "title": {
+      "fontFace": "Segoe UI",
+      "color": "#EAF3FC",
+      "fontSize": 13
+    },
+    "header": {
+      "fontFace": "Segoe UI",
+      "color": "#EAF3FC",
+      "fontSize": 14
+    },
+    "callout": {
+      "fontFace": "Segoe UI",
+      "color": "#4CDBED",
+      "fontSize": 27
+    }
+  }
+}

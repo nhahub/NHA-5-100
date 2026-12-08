@@ -1,0 +1,15 @@
+FaultKey,Fault Signal
+1,Battery / charging
+2,Cable / connector
+3,Circuit / component
+4,Clog / obstruction
+5,Heat / thermal
+6,Leak / seal
+7,Mechanical damage / wear
+8,Motor / drive
+9,No note
+10,Power / no power
+11,Screen / display
+12,Software / startup
+13,Switch / controls
+14,Unclassified note

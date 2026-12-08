@@ -1,0 +1,34 @@
+table Outcome
+	lineageTag: 709e92c0-340c-5257-aa71-056342f5864c
+
+	column OutcomeKey
+		dataType: int64
+		isKey
+		isHidden
+		formatString: 0
+		lineageTag: e934dd7e-ebdd-5672-a944-9c1904151c50
+		summarizeBy: none
+		sourceColumn: OutcomeKey
+
+	column Outcome
+		dataType: string
+		lineageTag: db403a7f-3100-507f-97c4-d76ba1d08af3
+		summarizeBy: none
+		sourceColumn: Outcome
+
+	partition Outcome = m
+		mode: import
+		source =
+				let
+				    Source = if DataFolder = null or Text.Trim(DataFolder) = "" then
+				        Binary.Decompress(Binary.FromText(Text.Combine({
+				        "H4sIAAAAAAAAA/MvLUnOz031Tq3U8YcwuQx1XPNSFPLTFHIy01K5jHTcMitSU7iMdYJSCxIzixKTclK5THRC87Lz8svzuAB+VKNvQAAAAA=="
+				        }), BinaryEncoding.Base64), Compression.GZip)
+				    else File.Contents(DataFolder & "Outcome.csv"),
+				    Raw = Csv.Document(Source, [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"OutcomeKey", Int64.Type}, {"Outcome", type text}}, "en-US")
+				    in
+				        Typed
+
+	annotation PBI_ResultType = Table

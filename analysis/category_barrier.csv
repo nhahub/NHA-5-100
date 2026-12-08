@@ -1,0 +1,241 @@
+product_category,barrier,attempts,fixed,end_of_life,repairable,outcome_unknown,barrier_logged,parts_barrier,notes,classified_notes,known_age,median_age,success_rate,end_of_life_rate,barrier_coverage,parts_share_of_logged,age_coverage,note_classification_coverage
+Food processor,Spare parts not available,921,0,921,0,0,921,921,558,293,294,8.0,0.0,1.0,1.0,1.0,0.31921824,0.52508961
+Power tool,Spare parts not available,918,0,918,0,0,918,918,624,321,323,7.0,0.0,1.0,1.0,1.0,0.35185185,0.51442308
+Vacuum,Spare parts too expensive,811,0,811,0,0,811,811,745,545,386,5.0,0.0,1.0,1.0,1.0,0.47595561,0.73154362
+Small home electrical,Spare parts not available,789,0,789,0,0,789,789,555,217,249,6.0,0.0,1.0,1.0,1.0,0.31558935,0.39099099
+Power tool,Product too worn out,781,0,781,0,0,781,0,591,262,184,10.0,0.0,1.0,1.0,0.0,0.23559539,0.44331641
+Small kitchen item,Spare parts not available,761,0,761,0,0,761,761,571,229,290,6.0,0.0,1.0,1.0,1.0,0.38107753,0.40105079
+Small home electrical,Product too worn out,747,0,747,0,0,747,0,661,208,52,11.0,0.0,1.0,1.0,0.0,0.06961178,0.31467474
+Hi-Fi separates,Spare parts not available,744,0,744,0,0,744,744,410,151,209,15.0,0.0,1.0,1.0,1.0,0.28091398,0.36829268
+Vacuum,Spare parts not available,742,0,742,0,0,742,742,428,272,201,6.0,0.0,1.0,1.0,1.0,0.27088949,0.63551402
+Food processor,No way to open product,734,0,734,0,0,734,0,509,162,274,5.0,0.0,1.0,1.0,0.0,0.373297,0.31827112
+Vacuum,Product too worn out,720,0,720,0,0,720,0,512,286,152,8.0,0.0,1.0,1.0,0.0,0.21111111,0.55859375
+Power tool,Spare parts too expensive,691,0,691,0,0,691,691,625,377,326,7.0,0.0,1.0,1.0,1.0,0.47178003,0.6032
+Portable radio,Spare parts not available,676,0,676,0,0,676,676,405,147,236,12.0,0.0,1.0,1.0,1.0,0.34911243,0.36296296
+Kettle,Spare parts not available,669,0,669,0,0,669,669,513,231,247,5.0,0.0,1.0,1.0,1.0,0.36920777,0.4502924
+Hi-Fi separates,Repair information not available,646,0,646,0,0,646,0,243,58,140,15.0,0.0,1.0,1.0,0.0,0.21671827,0.23868313
+Coffee maker,Spare parts too expensive,635,0,635,0,0,635,635,592,216,302,5.0,0.0,1.0,1.0,1.0,0.47559055,0.36486486
+Coffee maker,Spare parts not available,626,0,626,0,0,626,626,414,154,217,6.0,0.0,1.0,1.0,1.0,0.34664537,0.37198068
+Food processor,Product too worn out,604,0,604,0,0,604,0,381,153,108,11.5,0.0,1.0,1.0,0.0,0.17880795,0.4015748
+Toaster,Spare parts not available,596,0,596,0,0,596,596,449,103,230,6.0,0.0,1.0,1.0,1.0,0.38590604,0.22939866
+Coffee maker,No way to open product,559,0,559,0,0,559,0,435,141,228,5.0,0.0,1.0,1.0,0.0,0.4078712,0.32413793
+Vacuum,No way to open product,558,0,558,0,0,558,0,421,184,231,5.0,0.0,1.0,1.0,0.0,0.41397849,0.43705463
+Lamp,Spare parts not available,533,0,533,0,0,533,533,277,90,110,10.0,0.0,1.0,1.0,1.0,0.20637899,0.32490975
+Small home electrical,Repair information not available,505,0,505,0,0,505,0,209,66,88,5.0,0.0,1.0,1.0,0.0,0.17425743,0.31578947
+Vacuum,Repair information not available,504,0,504,0,0,504,0,167,66,89,5.0,0.0,1.0,1.0,0.0,0.1765873,0.39520958
+Coffee maker,Repair information not available,500,0,500,0,0,500,0,178,39,81,4.0,0.0,1.0,1.0,0.0,0.162,0.21910112
+Portable radio,Repair information not available,493,0,493,0,0,493,0,230,64,137,10.0,0.0,1.0,1.0,0.0,0.27789047,0.27826087
+Small home electrical,No way to open product,489,0,489,0,0,489,0,418,124,145,5.0,0.0,1.0,1.0,0.0,0.29652352,0.29665072
+Hi-Fi separates,Product too worn out,469,0,469,0,0,469,0,334,89,121,20.0,0.0,1.0,1.0,0.0,0.25799574,0.26646707
+Coffee maker,Product too worn out,453,0,453,0,0,453,0,346,156,132,8.5,0.0,1.0,1.0,0.0,0.29139073,0.45086705
+Small kitchen item,Product too worn out,445,0,445,0,0,445,0,389,160,112,10.0,0.0,1.0,1.0,0.0,0.25168539,0.41131105
+Kettle,Product too worn out,442,0,442,0,0,442,0,378,153,71,7.0,0.0,1.0,1.0,0.0,0.16063348,0.4047619
+Power tool,Repair information not available,428,0,428,0,0,428,0,141,56,77,5.0,0.0,1.0,1.0,0.0,0.17990654,0.39716312
+Food processor,Repair information not available,409,0,409,0,0,409,0,91,31,53,7.0,0.0,1.0,1.0,0.0,0.12958435,0.34065934
+Large home electrical,Spare parts not available,407,0,407,0,0,407,407,235,103,138,9.0,0.0,1.0,1.0,1.0,0.33906634,0.43829787
+Small kitchen item,Spare parts too expensive,403,0,403,0,0,403,403,360,133,174,6.0,0.0,1.0,1.0,1.0,0.43176179,0.36944444
+Small kitchen item,No way to open product,390,0,390,0,0,390,0,317,73,177,4.0,0.0,1.0,1.0,0.0,0.45384615,0.23028391
+Portable radio,Product too worn out,364,0,364,0,0,364,0,283,84,75,21.0,0.0,1.0,1.0,0.0,0.20604396,0.29681979
+Hair & beauty item,No way to open product,357,0,357,0,0,357,0,283,117,138,5.0,0.0,1.0,1.0,0.0,0.38655462,0.41342756
+Watch/clock,Spare parts not available,345,0,345,0,0,345,345,160,65,69,20.0,0.0,1.0,1.0,1.0,0.2,0.40625
+Sewing machine,Spare parts not available,342,0,342,0,0,342,342,111,41,53,27.0,0.0,1.0,1.0,1.0,0.15497076,0.36936937
+Food processor,Spare parts too expensive,326,0,326,0,0,326,326,281,161,178,6.0,0.0,1.0,1.0,1.0,0.54601227,0.57295374
+Power tool,No way to open product,321,0,321,0,0,321,0,262,94,135,5.0,0.0,1.0,1.0,0.0,0.42056075,0.35877863
+Small home electrical,Spare parts too expensive,304,0,304,0,0,304,304,277,116,138,5.0,0.0,1.0,1.0,1.0,0.45394737,0.41877256
+Toaster,Product too worn out,302,0,302,0,0,302,0,258,44,43,10.0,0.0,1.0,1.0,0.0,0.14238411,0.17054264
+Printer/scanner,Repair information not available,301,0,301,0,0,301,0,151,26,76,7.0,0.0,1.0,1.0,0.0,0.25249169,0.17218543
+Small kitchen item,Repair information not available,298,0,298,0,0,298,0,150,49,89,5.0,0.0,1.0,1.0,0.0,0.29865772,0.32666667
+TV and gaming-related accessories,Repair information not available,288,0,288,0,0,288,0,108,27,56,13.0,0.0,1.0,1.0,0.0,0.19444444,0.25
+Iron,No way to open product,286,0,286,0,0,286,0,249,74,111,5.0,0.0,1.0,1.0,0.0,0.38811189,0.29718876
+TV and gaming-related accessories,Spare parts not available,285,0,285,0,0,285,285,168,60,92,10.0,0.0,1.0,1.0,1.0,0.32280702,0.35714286
+Hi-Fi separates,No way to open product,283,0,283,0,0,283,0,220,62,107,10.0,0.0,1.0,1.0,0.0,0.37809187,0.28181818
+Sewing machine,Repair information not available,283,0,283,0,0,283,0,71,5,22,24.0,0.0,1.0,1.0,0.0,0.07773852,0.07042254
+Hair & beauty item,Spare parts not available,279,0,279,0,0,279,279,200,105,96,5.0,0.0,1.0,1.0,1.0,0.34408602,0.525
+Lamp,Repair information not available,279,0,279,0,0,279,0,42,9,19,9.0,0.0,1.0,1.0,0.0,0.06810036,0.21428571
+Iron,Spare parts not available,278,0,278,0,0,278,278,205,74,100,6.0,0.0,1.0,1.0,1.0,0.35971223,0.36097561
+Decorative or safety lights,Spare parts not available,273,0,273,0,0,273,273,180,62,108,5.0,0.0,1.0,1.0,1.0,0.3956044,0.34444444
+Large home electrical,Spare parts too expensive,272,0,272,0,0,272,272,241,113,130,7.0,0.0,1.0,1.0,1.0,0.47794118,0.46887967
+Hi-Fi separates,Spare parts too expensive,265,0,265,0,0,265,265,239,97,138,13.0,0.0,1.0,1.0,1.0,0.52075472,0.40585774
+Hi-Fi integrated,Repair information not available,263,0,263,0,0,263,0,123,25,74,14.0,0.0,1.0,1.0,0.0,0.28136882,0.20325203
+Hi-Fi integrated,Spare parts not available,256,0,256,0,0,256,256,153,44,75,15.0,0.0,1.0,1.0,1.0,0.29296875,0.2875817
+Toy,Spare parts not available,256,0,256,0,0,256,256,165,78,88,10.0,0.0,1.0,1.0,1.0,0.34375,0.47272727
+Toaster,No way to open product,254,0,254,0,0,254,0,210,37,104,5.0,0.0,1.0,1.0,0.0,0.40944882,0.17619048
+Lamp,No way to open product,253,0,253,0,0,253,0,211,68,83,7.0,0.0,1.0,1.0,0.0,0.32806324,0.32227488
+Toaster,Spare parts too expensive,252,0,252,0,0,252,252,225,48,132,5.0,0.0,1.0,1.0,1.0,0.52380952,0.21333333
+Large home electrical,Repair information not available,247,0,247,0,0,247,0,88,32,46,7.0,0.0,1.0,1.0,0.0,0.18623482,0.36363636
+Lamp,Product too worn out,245,0,245,0,0,245,0,189,50,29,10.0,0.0,1.0,1.0,0.0,0.11836735,0.26455026
+Kettle,Spare parts too expensive,234,0,234,0,0,234,234,202,69,109,5.0,0.0,1.0,1.0,1.0,0.46581197,0.34158416
+Large home electrical,Product too worn out,229,0,229,0,0,229,0,182,83,56,10.0,0.0,1.0,1.0,0.0,0.24454148,0.45604396
+Decorative or safety lights,No way to open product,228,0,228,0,0,228,0,178,70,90,5.0,0.0,1.0,1.0,0.0,0.39473684,0.39325843
+Iron,Product too worn out,228,0,228,0,0,228,0,185,65,30,8.0,0.0,1.0,1.0,0.0,0.13157895,0.35135135
+Kettle,No way to open product,224,0,224,0,0,224,0,188,80,90,5.0,0.0,1.0,1.0,0.0,0.40178571,0.42553191
+Portable radio,No way to open product,219,0,219,0,0,219,0,183,65,86,10.0,0.0,1.0,1.0,0.0,0.39269406,0.35519126
+Watch/clock,Product too worn out,216,0,216,0,0,216,0,149,42,55,23.0,0.0,1.0,1.0,0.0,0.25462963,0.28187919
+Portable radio,Spare parts too expensive,216,0,216,0,0,216,216,187,64,117,10.0,0.0,1.0,1.0,1.0,0.54166667,0.34224599
+Iron,Spare parts too expensive,215,0,215,0,0,215,215,187,53,107,6.0,0.0,1.0,1.0,1.0,0.49767442,0.28342246
+Printer/scanner,Spare parts not available,208,0,208,0,0,208,208,109,25,58,8.0,0.0,1.0,1.0,1.0,0.27884615,0.2293578
+Laptop,Spare parts too expensive,208,0,208,0,0,208,208,179,95,108,8.0,0.0,1.0,1.0,1.0,0.51923077,0.53072626
+Flat screen,Spare parts too expensive,202,0,202,0,0,202,202,175,71,100,8.0,0.0,1.0,1.0,1.0,0.4950495,0.40571429
+Watch/clock,Repair information not available,200,0,200,0,0,200,0,60,12,29,10.0,0.0,1.0,1.0,0.0,0.145,0.2
+Sewing machine,Product too worn out,198,0,198,0,0,198,0,105,18,23,43.0,0.0,1.0,1.0,0.0,0.11616162,0.17142857
+TV and gaming-related accessories,Product too worn out,196,0,196,0,0,196,0,142,44,34,20.5,0.0,1.0,1.0,0.0,0.17346939,0.30985915
+Battery/charger/adapter,Product too worn out,194,0,194,0,0,194,0,142,72,31,7.0,0.0,1.0,1.0,0.0,0.15979381,0.50704225
+Flat screen,Repair information not available,192,0,192,0,0,192,0,94,35,55,10.0,0.0,1.0,1.0,0.0,0.28645833,0.37234043
+Battery/charger/adapter,No way to open product,189,0,189,0,0,189,0,148,58,72,5.0,0.0,1.0,1.0,0.0,0.38095238,0.39189189
+Hair & beauty item,Product too worn out,187,0,187,0,0,187,0,152,60,31,10.0,0.0,1.0,1.0,0.0,0.1657754,0.39473684
+Hair dryer,No way to open product,184,0,184,0,0,184,0,141,56,73,6.0,0.0,1.0,1.0,0.0,0.39673913,0.39716312
+Decorative or safety lights,Product too worn out,180,0,180,0,0,180,0,137,43,37,11.0,0.0,1.0,1.0,0.0,0.20555556,0.31386861
+Battery/charger/adapter,Repair information not available,178,0,178,0,0,178,0,77,35,29,5.0,0.0,1.0,1.0,0.0,0.16292135,0.45454545
+Toy,Repair information not available,177,0,177,0,0,177,0,65,20,51,6.0,0.0,1.0,1.0,0.0,0.28813559,0.30769231
+Watch/clock,No way to open product,175,0,175,0,0,175,0,137,23,50,10.0,0.0,1.0,1.0,0.0,0.28571429,0.16788321
+Laptop,Repair information not available,174,0,174,0,0,174,0,96,37,44,7.0,0.0,1.0,1.0,0.0,0.25287356,0.38541667
+Battery/charger/adapter,Spare parts not available,174,0,174,0,0,174,174,93,53,44,5.0,0.0,1.0,1.0,1.0,0.25287356,0.56989247
+Flat screen,Spare parts not available,173,0,173,0,0,173,173,101,35,74,10.0,0.0,1.0,1.0,1.0,0.42774566,0.34653465
+Toaster,Repair information not available,161,0,161,0,0,161,0,65,15,39,6.0,0.0,1.0,1.0,0.0,0.24223602,0.23076923
+Kettle,Repair information not available,160,0,160,0,0,160,0,60,21,32,5.0,0.0,1.0,1.0,0.0,0.2,0.35
+Fan,Spare parts not available,158,0,158,0,0,158,158,125,74,65,5.0,0.0,1.0,1.0,1.0,0.41139241,0.592
+Toy,No way to open product,158,0,158,0,0,158,0,127,34,58,6.5,0.0,1.0,1.0,0.0,0.36708861,0.26771654
+Headphones,Spare parts not available,157,0,157,0,0,157,157,77,30,45,3.0,0.0,1.0,1.0,1.0,0.2866242,0.38961039
+Laptop,Spare parts not available,151,0,151,0,0,151,151,93,47,53,10.0,0.0,1.0,1.0,1.0,0.35099338,0.50537634
+Fan,Product too worn out,147,0,147,0,0,147,0,134,60,24,8.5,0.0,1.0,1.0,0.0,0.16326531,0.44776119
+Printer/scanner,Product too worn out,146,0,146,0,0,146,0,110,23,25,8.0,0.0,1.0,1.0,0.0,0.17123288,0.20909091
+Hair dryer,Spare parts not available,138,0,138,0,0,138,138,110,49,54,10.0,0.0,1.0,1.0,1.0,0.39130435,0.44545455
+Decorative or safety lights,Repair information not available,136,0,136,0,0,136,0,38,7,24,5.0,0.0,1.0,1.0,0.0,0.17647059,0.18421053
+Paper shredder,Spare parts not available,133,0,133,0,0,133,133,118,66,61,5.0,0.0,1.0,1.0,1.0,0.45864662,0.55932203
+Hair & beauty item,Repair information not available,133,0,133,0,0,133,0,60,22,30,6.0,0.0,1.0,1.0,0.0,0.22556391,0.36666667
+Printer/scanner,Spare parts too expensive,132,0,132,0,0,132,132,110,22,63,6.0,0.0,1.0,1.0,1.0,0.47727273,0.2
+Toy,Product too worn out,122,0,122,0,0,122,0,93,37,21,26.0,0.0,1.0,1.0,0.0,0.17213115,0.39784946
+Hi-Fi integrated,Product too worn out,121,0,121,0,0,121,0,91,21,18,26.5,0.0,1.0,1.0,0.0,0.14876033,0.23076923
+Hi-Fi separates,Lack of equipment,120,0,120,0,0,120,0,114,31,49,20.0,0.0,1.0,1.0,0.0,0.40833333,0.27192982
+Large home electrical,No way to open product,117,0,117,0,0,117,0,92,35,48,8.0,0.0,1.0,1.0,0.0,0.41025641,0.38043478
+Headphones,No way to open product,116,0,116,0,0,116,0,81,24,49,3.0,0.0,1.0,1.0,0.0,0.42241379,0.2962963
+Power tool,Lack of equipment,114,0,114,0,0,114,0,107,35,49,6.0,0.0,1.0,1.0,0.0,0.42982456,0.3271028
+Hair & beauty item,Spare parts too expensive,114,0,114,0,0,114,114,91,47,57,5.0,0.0,1.0,1.0,1.0,0.5,0.51648352
+Lamp,Spare parts too expensive,111,0,111,0,0,111,111,101,34,51,10.0,0.0,1.0,1.0,1.0,0.45945946,0.33663366
+Handheld entertainment device,Spare parts not available,110,0,110,0,0,110,110,81,31,41,15.0,0.0,1.0,1.0,1.0,0.37272727,0.38271605
+TV and gaming-related accessories,Spare parts too expensive,107,0,107,0,0,107,107,96,34,48,11.0,0.0,1.0,1.0,1.0,0.44859813,0.35416667
+Iron,Repair information not available,106,0,106,0,0,106,0,56,10,29,5.0,0.0,1.0,1.0,0.0,0.27358491,0.17857143
+Laptop,Product too worn out,105,0,105,0,0,105,0,86,32,21,11.0,0.0,1.0,1.0,0.0,0.2,0.37209302
+Fan,Spare parts too expensive,100,0,100,0,0,100,100,92,66,45,5.0,0.0,1.0,1.0,1.0,0.45,0.7173913
+Headphones,Repair information not available,99,0,99,0,0,99,0,21,5,14,3.5,0.0,1.0,1.0,0.0,0.14141414,0.23809524
+Portable radio,Lack of equipment,96,0,96,0,0,96,0,92,31,51,9.0,0.0,1.0,1.0,0.0,0.53125,0.33695652
+Vacuum,Lack of equipment,95,0,95,0,0,95,0,90,40,36,7.5,0.0,1.0,1.0,0.0,0.37894737,0.44444444
+Watch/clock,Lack of equipment,95,0,95,0,0,95,0,88,9,29,30.0,0.0,1.0,1.0,0.0,0.30526316,0.10227273
+Paper shredder,Product too worn out,93,0,93,0,0,93,0,89,35,18,10.0,0.0,1.0,1.0,0.0,0.19354839,0.39325843
+Laptop,No way to open product,92,0,92,0,0,92,0,85,33,45,10.0,0.0,1.0,1.0,0.0,0.48913043,0.38823529
+Coffee maker,Lack of equipment,91,0,91,0,0,91,0,83,20,29,7.0,0.0,1.0,1.0,0.0,0.31868132,0.24096386
+Hair dryer,Product too worn out,91,0,91,0,0,91,0,76,32,8,15.0,0.0,1.0,1.0,0.0,0.08791209,0.42105263
+Tablet,Spare parts not available,89,0,89,0,0,89,89,46,28,24,8.0,0.0,1.0,1.0,1.0,0.26966292,0.60869565
+Mobile,Spare parts not available,88,0,88,0,0,88,88,51,30,23,8.0,0.0,1.0,1.0,1.0,0.26136364,0.58823529
+Printer/scanner,No way to open product,88,0,88,0,0,88,0,74,12,37,7.0,0.0,1.0,1.0,0.0,0.42045455,0.16216216
+Food processor,Lack of equipment,86,0,86,0,0,86,0,79,31,40,6.5,0.0,1.0,1.0,0.0,0.46511628,0.39240506
+Tablet,Repair information not available,85,0,85,0,0,85,0,44,21,20,6.5,0.0,1.0,1.0,0.0,0.23529412,0.47727273
+Hi-Fi integrated,No way to open product,82,0,82,0,0,82,0,66,10,38,11.0,0.0,1.0,1.0,0.0,0.46341463,0.15151515
+Laptop,Lack of equipment,82,0,82,0,0,82,0,77,30,30,7.5,0.0,1.0,1.0,0.0,0.36585366,0.38961039
+Small home electrical,Lack of equipment,81,0,81,0,0,81,0,77,28,33,5.0,0.0,1.0,1.0,0.0,0.40740741,0.36363636
+Lamp,Lack of equipment,75,0,75,0,0,75,0,71,22,19,20.0,0.0,1.0,1.0,0.0,0.25333333,0.30985915
+Fan,No way to open product,74,0,74,0,0,74,0,61,25,36,5.0,0.0,1.0,1.0,0.0,0.48648649,0.40983607
+Hi-Fi integrated,Spare parts too expensive,73,0,73,0,0,73,73,60,21,29,12.0,0.0,1.0,1.0,1.0,0.39726027,0.35
+Headphones,Product too worn out,73,0,73,0,0,73,0,53,23,8,5.5,0.0,1.0,1.0,0.0,0.10958904,0.43396226
+Battery/charger/adapter,Spare parts too expensive,73,0,73,0,0,73,73,62,29,42,5.0,0.0,1.0,1.0,1.0,0.57534247,0.46774194
+Aircon/dehumidifier,Spare parts not available,73,0,73,0,0,73,73,61,33,31,5.0,0.0,1.0,1.0,1.0,0.42465753,0.54098361
+TV and gaming-related accessories,No way to open product,73,0,73,0,0,73,0,51,6,20,6.5,0.0,1.0,1.0,0.0,0.2739726,0.11764706
+Small kitchen item,Lack of equipment,71,0,71,0,0,71,0,68,21,31,5.0,0.0,1.0,1.0,0.0,0.43661972,0.30882353
+Decorative or safety lights,Spare parts too expensive,71,0,71,0,0,71,71,57,17,38,5.0,0.0,1.0,1.0,1.0,0.53521127,0.29824561
+Mobile,Repair information not available,70,0,70,0,0,70,0,35,8,17,4.0,0.0,1.0,1.0,0.0,0.24285714,0.22857143
+Tablet,No way to open product,70,0,70,0,0,70,0,55,28,19,5.0,0.0,1.0,1.0,0.0,0.27142857,0.50909091
+Handheld entertainment device,Repair information not available,67,0,67,0,0,67,0,29,10,18,6.5,0.0,1.0,1.0,0.0,0.26865672,0.34482759
+Watch/clock,Spare parts too expensive,67,0,67,0,0,67,67,55,18,32,10.0,0.0,1.0,1.0,1.0,0.47761194,0.32727273
+Large home electrical,Lack of equipment,66,0,66,0,0,66,0,64,24,25,6.0,0.0,1.0,1.0,0.0,0.37878788,0.375
+Digital compact camera,Repair information not available,64,0,64,0,0,64,0,27,7,16,10.0,0.0,1.0,1.0,0.0,0.25,0.25925926
+Tablet,Spare parts too expensive,63,0,63,0,0,63,63,53,35,32,5.0,0.0,1.0,1.0,1.0,0.50793651,0.66037736
+PC accessory,Spare parts not available,63,0,63,0,0,63,63,37,11,20,3.5,0.0,1.0,1.0,1.0,0.31746032,0.2972973
+Tablet,Product too worn out,62,0,62,0,0,62,0,49,27,10,8.0,0.0,1.0,1.0,0.0,0.16129032,0.55102041
+PC accessory,Repair information not available,62,0,62,0,0,62,0,20,0,12,6.5,0.0,1.0,1.0,0.0,0.19354839,0.0
+Handheld entertainment device,No way to open product,59,0,59,0,0,59,0,37,11,18,13.5,0.0,1.0,1.0,0.0,0.30508475,0.2972973
+Mobile,Spare parts too expensive,58,0,58,0,0,58,58,52,33,27,5.0,0.0,1.0,1.0,1.0,0.46551724,0.63461538
+Mobile,Lack of equipment,56,0,56,0,0,56,0,54,20,14,7.5,0.0,1.0,1.0,0.0,0.25,0.37037037
+Hair dryer,Spare parts too expensive,55,0,55,0,0,55,55,43,22,29,5.0,0.0,1.0,1.0,1.0,0.52727273,0.51162791
+Projector,Repair information not available,55,0,55,0,0,55,0,15,4,9,5.0,0.0,1.0,1.0,0.0,0.16363636,0.26666667
+Digital compact camera,Spare parts not available,54,0,54,0,0,54,54,26,14,11,10.0,0.0,1.0,1.0,1.0,0.2037037,0.53846154
+DSLR/video camera,Spare parts not available,53,0,53,0,0,53,53,39,12,17,15.0,0.0,1.0,1.0,1.0,0.32075472,0.30769231
+Paper shredder,Spare parts too expensive,53,0,53,0,0,53,53,49,27,22,4.5,0.0,1.0,1.0,1.0,0.41509434,0.55102041
+Toy,Spare parts too expensive,52,0,52,0,0,52,52,44,20,24,4.0,0.0,1.0,1.0,1.0,0.46153846,0.45454545
+Handheld entertainment device,Product too worn out,51,0,51,0,0,51,0,40,18,7,31.0,0.0,1.0,1.0,0.0,0.1372549,0.45
+Flat screen,Product too worn out,51,0,51,0,0,51,0,31,14,11,10.0,0.0,1.0,1.0,0.0,0.21568627,0.4516129
+Printer/scanner,Lack of equipment,51,0,51,0,0,51,0,46,11,13,8.0,0.0,1.0,1.0,0.0,0.25490196,0.23913043
+Aircon/dehumidifier,Repair information not available,51,0,51,0,0,51,0,32,9,15,4.0,0.0,1.0,1.0,0.0,0.29411765,0.28125
+TV and gaming-related accessories,Lack of equipment,49,0,49,0,0,49,0,47,13,16,9.0,0.0,1.0,1.0,0.0,0.32653061,0.27659574
+Sewing machine,No way to open product,48,0,48,0,0,48,0,35,2,13,10.0,0.0,1.0,1.0,0.0,0.27083333,0.05714286
+Fan,Repair information not available,48,0,48,0,0,48,0,25,8,18,3.0,0.0,1.0,1.0,0.0,0.375,0.32
+Digital compact camera,No way to open product,44,0,44,0,0,44,0,33,11,19,10.0,0.0,1.0,1.0,0.0,0.43181818,0.33333333
+Aircon/dehumidifier,Spare parts too expensive,44,0,44,0,0,44,44,39,15,21,5.0,0.0,1.0,1.0,1.0,0.47727273,0.38461538
+Games console,Repair information not available,43,0,43,0,0,43,0,18,4,8,5.0,0.0,1.0,1.0,0.0,0.18604651,0.22222222
+Desktop computer,Repair information not available,43,0,43,0,0,43,0,9,2,2,24.0,0.0,1.0,1.0,0.0,0.04651163,0.22222222
+Projector,Spare parts not available,42,0,42,0,0,42,42,25,6,13,45.0,0.0,1.0,1.0,1.0,0.30952381,0.24
+Mobile,No way to open product,40,0,40,0,0,40,0,35,20,17,5.0,0.0,1.0,1.0,0.0,0.425,0.57142857
+Desktop computer,Spare parts not available,40,0,40,0,0,40,40,14,3,10,11.5,0.0,1.0,1.0,1.0,0.25,0.21428571
+Hair dryer,Repair information not available,39,0,39,0,0,39,0,10,4,3,14.0,0.0,1.0,1.0,0.0,0.07692308,0.4
+Sewing machine,Lack of equipment,39,0,39,0,0,39,0,36,5,13,30.0,0.0,1.0,1.0,0.0,0.33333333,0.13888889
+Tablet,Lack of equipment,38,0,38,0,0,38,0,36,15,11,4.0,0.0,1.0,1.0,0.0,0.28947368,0.41666667
+DSLR/video camera,Repair information not available,38,0,38,0,0,38,0,24,5,9,17.0,0.0,1.0,1.0,0.0,0.23684211,0.20833333
+Mobile,Product too worn out,38,0,38,0,0,38,0,33,14,7,7.0,0.0,1.0,1.0,0.0,0.18421053,0.42424242
+Toaster,Lack of equipment,37,0,37,0,0,37,0,36,10,18,10.0,0.0,1.0,1.0,0.0,0.48648649,0.27777778
+Aircon/dehumidifier,Product too worn out,36,0,36,0,0,36,0,32,10,3,2.0,0.0,1.0,1.0,0.0,0.08333333,0.3125
+Kettle,Lack of equipment,36,0,36,0,0,36,0,33,9,15,7.0,0.0,1.0,1.0,0.0,0.41666667,0.27272727
+Flat screen,No way to open product,36,0,36,0,0,36,0,24,12,14,9.5,0.0,1.0,1.0,0.0,0.38888889,0.5
+Handheld entertainment device,Spare parts too expensive,36,0,36,0,0,36,36,31,11,20,13.5,0.0,1.0,1.0,1.0,0.55555556,0.35483871
+Games console,Spare parts not available,35,0,35,0,0,35,35,19,10,12,14.0,0.0,1.0,1.0,1.0,0.34285714,0.52631579
+Toy,Lack of equipment,34,0,34,0,0,34,0,29,14,15,3.0,0.0,1.0,1.0,0.0,0.44117647,0.48275862
+Iron,Lack of equipment,33,0,33,0,0,33,0,30,8,17,7.0,0.0,1.0,1.0,0.0,0.51515152,0.26666667
+Sewing machine,Spare parts too expensive,31,0,31,0,0,31,31,31,16,12,24.5,0.0,1.0,1.0,1.0,0.38709677,0.51612903
+Aircon/dehumidifier,No way to open product,30,0,30,0,0,30,0,26,7,10,3.5,0.0,1.0,1.0,0.0,0.33333333,0.26923077
+DSLR/video camera,Product too worn out,30,0,30,0,0,30,0,28,9,8,27.0,0.0,1.0,1.0,0.0,0.26666667,0.32142857
+Decorative or safety lights,Lack of equipment,28,0,28,0,0,28,0,27,7,7,5.0,0.0,1.0,1.0,0.0,0.25,0.25925926
+PC accessory,No way to open product,27,0,27,0,0,27,0,21,7,11,5.0,0.0,1.0,1.0,0.0,0.40740741,0.33333333
+Headphones,Spare parts too expensive,27,0,27,0,0,27,27,23,8,14,4.0,0.0,1.0,1.0,1.0,0.51851852,0.34782609
+Hi-Fi integrated,Lack of equipment,27,0,27,0,0,27,0,24,7,9,15.0,0.0,1.0,1.0,0.0,0.33333333,0.29166667
+Flat screen,Lack of equipment,27,0,27,0,0,27,0,22,10,12,5.0,0.0,1.0,1.0,0.0,0.44444444,0.45454545
+Headphones,Lack of equipment,27,0,27,0,0,27,0,26,9,12,3.0,0.0,1.0,1.0,0.0,0.44444444,0.34615385
+PC accessory,Product too worn out,26,0,26,0,0,26,0,21,5,3,13.0,0.0,1.0,1.0,0.0,0.11538462,0.23809524
+Battery/charger/adapter,Lack of equipment,25,0,25,0,0,25,0,20,6,5,10.0,0.0,1.0,1.0,0.0,0.2,0.3
+Handheld entertainment device,Lack of equipment,25,0,25,0,0,25,0,22,9,8,7.0,0.0,1.0,1.0,0.0,0.32,0.40909091
+Desktop computer,Spare parts too expensive,25,0,25,0,0,25,25,21,9,16,13.0,0.0,1.0,1.0,1.0,0.64,0.42857143
+DSLR/video camera,No way to open product,23,0,23,0,0,23,0,20,9,12,12.5,0.0,1.0,1.0,0.0,0.52173913,0.45
+Misc,Spare parts not available,23,0,23,0,0,23,23,18,0,6,10.0,0.0,1.0,1.0,1.0,0.26086957,0.0
+Musical instrument,Repair information not available,23,0,23,0,0,23,0,12,2,8,10.5,0.0,1.0,1.0,0.0,0.34782609,0.16666667
+Musical instrument,Spare parts not available,23,0,23,0,0,23,23,17,5,8,10.0,0.0,1.0,1.0,1.0,0.34782609,0.29411765
+Digital compact camera,Lack of equipment,22,0,22,0,0,22,0,21,5,10,4.5,0.0,1.0,1.0,0.0,0.45454545,0.23809524
+Hair & beauty item,Lack of equipment,22,0,22,0,0,22,0,21,5,6,7.5,0.0,1.0,1.0,0.0,0.27272727,0.23809524
+Projector,Product too worn out,22,0,22,0,0,22,0,14,1,6,40.0,0.0,1.0,1.0,0.0,0.27272727,0.07142857
+Aircon/dehumidifier,Lack of equipment,21,0,21,0,0,21,0,18,7,10,4.5,0.0,1.0,1.0,0.0,0.47619048,0.38888889
+Digital compact camera,Product too worn out,21,0,21,0,0,21,0,14,6,6,11.5,0.0,1.0,1.0,0.0,0.28571429,0.42857143
+Projector,No way to open product,20,0,20,0,0,20,0,17,3,5,30.0,0.0,1.0,1.0,0.0,0.25,0.17647059
+PC accessory,Spare parts too expensive,19,0,19,0,0,19,19,18,3,6,13.5,0.0,1.0,1.0,1.0,0.31578947,0.16666667
+Games console,Spare parts too expensive,19,0,19,0,0,19,19,16,8,9,8.0,0.0,1.0,1.0,1.0,0.47368421,0.5
+Games console,Product too worn out,19,0,19,0,0,19,0,18,10,8,16.5,0.0,1.0,1.0,0.0,0.42105263,0.55555556
+Paper shredder,Repair information not available,17,0,17,0,0,17,0,9,1,8,8.5,0.0,1.0,1.0,0.0,0.47058824,0.11111111
+Musical instrument,Product too worn out,17,0,17,0,0,17,0,15,6,2,18.0,0.0,1.0,1.0,0.0,0.11764706,0.4
+Games console,No way to open product,17,0,17,0,0,17,0,13,4,5,5.0,0.0,1.0,1.0,0.0,0.29411765,0.30769231
+Misc,Product too worn out,17,0,17,0,0,17,0,17,4,10,9.0,0.0,1.0,1.0,0.0,0.58823529,0.23529412
+Games console,Lack of equipment,16,0,16,0,0,16,0,14,5,8,4.0,0.0,1.0,1.0,0.0,0.5,0.35714286
+Paper shredder,No way to open product,15,0,15,0,0,15,0,14,2,9,5.0,0.0,1.0,1.0,0.0,0.6,0.14285714
+Projector,Spare parts too expensive,14,0,14,0,0,14,14,11,0,6,11.5,0.0,1.0,1.0,1.0,0.42857143,0.0
+Fan,Lack of equipment,14,0,14,0,0,14,0,14,4,6,4.5,0.0,1.0,1.0,0.0,0.42857143,0.28571429
+Digital compact camera,Spare parts too expensive,13,0,13,0,0,13,13,13,6,11,10.0,0.0,1.0,1.0,1.0,0.84615385,0.46153846
+PC accessory,Lack of equipment,13,0,13,0,0,13,0,11,6,5,8.0,0.0,1.0,1.0,0.0,0.38461538,0.54545455
+DSLR/video camera,Spare parts too expensive,12,0,12,0,0,12,12,8,1,5,10.0,0.0,1.0,1.0,1.0,0.41666667,0.125
+Desktop computer,Product too worn out,12,0,12,0,0,12,0,4,3,0,,0.0,1.0,1.0,0.0,0.0,0.75
+Misc,Repair information not available,12,0,12,0,0,12,0,8,3,6,11.0,0.0,1.0,1.0,0.0,0.5,0.375
+Misc,Spare parts too expensive,11,0,11,0,0,11,11,10,1,3,5.0,0.0,1.0,1.0,1.0,0.27272727,0.1
+DSLR/video camera,Lack of equipment,11,0,11,0,0,11,0,10,3,1,27.0,0.0,1.0,1.0,0.0,0.09090909,0.3
+Hair dryer,Lack of equipment,9,0,9,0,0,9,0,9,3,4,10.0,0.0,1.0,1.0,0.0,0.44444444,0.33333333
+Musical instrument,Spare parts too expensive,9,0,9,0,0,9,9,9,1,6,6.5,0.0,1.0,1.0,1.0,0.66666667,0.11111111
+Projector,Lack of equipment,6,0,6,0,0,6,0,6,0,2,27.5,0.0,1.0,1.0,0.0,0.33333333,0.0
+Desktop computer,Lack of equipment,6,0,6,0,0,6,0,5,0,4,9.0,0.0,1.0,1.0,0.0,0.66666667,0.0
+Misc,No way to open product,6,0,6,0,0,6,0,6,2,2,6.0,0.0,1.0,1.0,0.0,0.33333333,0.33333333
+Paper shredder,Lack of equipment,6,0,6,0,0,6,0,6,1,3,8.0,0.0,1.0,1.0,0.0,0.5,0.16666667
+Misc,Lack of equipment,5,0,5,0,0,5,0,5,2,3,6.0,0.0,1.0,1.0,0.0,0.6,0.4
+Musical instrument,Lack of equipment,4,0,4,0,0,4,0,2,0,3,2.0,0.0,1.0,1.0,0.0,0.75,0.0
+Desktop computer,No way to open product,2,0,2,0,0,2,0,1,0,1,6.0,0.0,1.0,1.0,0.0,0.5,0.0
+Musical instrument,No way to open product,2,0,2,0,0,2,0,1,0,1,30.0,0.0,1.0,1.0,0.0,0.5,0.0

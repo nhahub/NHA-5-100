@@ -1,0 +1,8 @@
+barrier,attempts,fixed,end_of_life,repairable,outcome_unknown,barrier_logged,parts_barrier,notes,classified_notes,known_age,median_age,success_rate,end_of_life_rate,barrier_coverage,parts_share_of_logged,age_coverage,note_classification_coverage
+Not recorded,60139,0,60139,0,0,0,0,46930,15767,20322,8.0,0.0,1.0,0.0,,0.33791716,0.33596846
+Spare parts not available,12681,0,12681,0,0,12681,12681,8041,3402,4095,8.0,0.0,1.0,1.0,1.0,0.32292406,0.42308171
+Product too worn out,8500,0,8500,0,0,8500,0,6564,2462,1600,10.0,0.0,1.0,1.0,0.0,0.18823529,0.37507617
+Repair information not available,7877,0,7877,0,0,7877,0,3001,860,1592,7.0,0.0,1.0,1.0,0.0,0.2021074,0.28657114
+No way to open product,6942,0,6942,0,0,6942,0,5485,1785,2681,5.0,0.0,1.0,1.0,0.0,0.38619994,0.325433
+Spare parts too expensive,6423,0,6423,0,0,6423,6423,5710,2662,3113,6.0,0.0,1.0,1.0,1.0,0.48466449,0.46619965
+Lack of equipment,1759,0,1759,0,0,1759,0,1640,516,671,8.0,0.0,1.0,1.0,0.0,0.38146674,0.31463415

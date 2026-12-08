@@ -1,0 +1,77 @@
+// Run in Power BI Desktop DAX Query View after refreshing every model table.
+EVALUATE
+VAR Cases =
+    UNION(
+        ROW("Metric", "Attempts", "Expected", 416282.0, "Model", [Attempts]),
+        ROW("Metric", "Fixed", "Expected", 226733.0, "Model", [Fixed]),
+        ROW("Metric", "Success rate", "Expected", DIVIDE(226733, 416282), "Model", [Success rate]),
+        ROW("Metric", "End of life", "Expected", 104321.0, "Model", [End of life]),
+        ROW("Metric", "Repairable", "Expected", 72504.0, "Model", [Repairable]),
+        ROW("Metric", "Unknown outcome", "Expected", 12724.0, "Model", [Unknown outcome]),
+        ROW("Metric", "End-of-life rate", "Expected", DIVIDE(104321, 416282), "Model", [End-of-life rate]),
+        ROW("Metric", "Unsuccessful", "Expected", 176825.0, "Model", [Unsuccessful]),
+        ROW("Metric", "Locations", "Expected", 34.0, "Model", [Locations]),
+        ROW("Metric", "Brand coverage", "Expected", DIVIDE(257941, 416282), "Model", [Brand coverage]),
+        ROW("Metric", "Logged barriers", "Expected", 44182.0, "Model", [Logged barriers]),
+        ROW("Metric", "Barrier coverage", "Expected", DIVIDE(44182, 104321), "Model", [Barrier coverage]),
+        ROW("Metric", "Parts barriers", "Expected", 19104.0, "Model", [Parts barriers]),
+        ROW("Metric", "Parts unavailable", "Expected", 12681.0, "Model", [Parts unavailable]),
+        ROW("Metric", "Parts too expensive", "Expected", 6423.0, "Model", [Parts too expensive]),
+        ROW("Metric", "Power tool parts unavailable", "Expected", 918.0,
+            "Model", CALCULATE([Parts unavailable], 'Category'[Category] = "Power tool")),
+        ROW("Metric", "Power tool parts too expensive", "Expected", 691.0,
+            "Model", CALCULATE([Parts too expensive], 'Category'[Category] = "Power tool")),
+        ROW("Metric", "Parts share", "Expected", DIVIDE(19104, 44182), "Model", [Parts share of logged barriers]),
+        ROW("Metric", "Known age", "Expected", 139163.0, "Model", [Known age]),
+        ROW("Metric", "Age coverage", "Expected", DIVIDE(139163, 416282), "Model", [Age coverage]),
+        ROW("Metric", "Median age", "Expected", 8.0, "Model", [Median age]),
+        ROW("Metric", "Notes", "Expected", 316435.0, "Model", [Attempts with notes]),
+        ROW("Metric", "Classified notes", "Expected", 115079.0, "Model", [Classified notes]),
+        ROW("Metric", "Note classification coverage", "Expected", DIVIDE(115079, 316435), "Model", [Note classification coverage]),
+        ROW("Metric", "2026 attempts", "Expected", 55934.0,
+            "Model", CALCULATE([Attempts], 'Calendar'[Year] = 2026)),
+        ROW("Metric", "Vacuum attempts", "Expected", 34840.0,
+            "Model", CALCULATE([Attempts], 'Category'[Category] = "Vacuum")),
+        ROW("Metric", "UK attempts", "Expected", 113695.0,
+            "Model", CALCULATE([Attempts], 'Country'[Country] = "United Kingdom")),
+        ROW("Metric", "Known ages 0–2", "Expected", 18411.0,
+            "Model", CALCULATE([Known age], 'Age'[Age Band] = "0–2"))
+    )
+RETURN
+    ADDCOLUMNS(
+        Cases, "Check", IF(NOT ISBLANK([Model]) && ABS([Model] - [Expected]) < 0.0000001, "PASS", "FAIL")
+    )
+ORDER BY [Metric]
+
+EVALUATE
+SUMMARIZECOLUMNS(
+    'Category'[Category],
+    TREATAS({"Vacuum", "Lamp", "Coffee maker"}, 'Category'[Category]),
+    "Reported attempts", [Attempts],
+    "Successful attempts", [Fixed],
+    "Fixed share", [Success rate]
+)
+ORDER BY [Reported attempts] DESC
+
+EVALUATE
+FILTER(
+    SUMMARIZECOLUMNS(
+        'Barrier'[Barrier],
+        "Count of barrier", [Logged barriers],
+        "Cumulative share", [Cumulative barrier share]
+    ),
+    NOT ISBLANK([Count of barrier])
+)
+ORDER BY [Count of barrier] DESC
+
+
+EVALUATE
+SUMMARIZECOLUMNS(
+    'Category'[Category],
+    TREATAS({"Power tool", "Vacuum", "Coffee maker"}, 'Category'[Category]),
+    "Parts unavailable", [Parts unavailable],
+    "Parts too expensive", [Parts too expensive],
+    "Total parts barriers", [Parts barriers],
+    "Barrier coverage", [Barrier coverage]
+)
+ORDER BY [Total parts barriers] DESC

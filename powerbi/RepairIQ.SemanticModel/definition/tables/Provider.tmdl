@@ -1,0 +1,34 @@
+table Provider
+	lineageTag: b7c0792e-5d08-5886-87b2-8f7d79ba9505
+
+	column ProviderKey
+		dataType: int64
+		isKey
+		isHidden
+		formatString: 0
+		lineageTag: a39d9bbe-9a3c-5260-9442-4cb1c7d0e873
+		summarizeBy: none
+		sourceColumn: ProviderKey
+
+	column Provider
+		dataType: string
+		lineageTag: 8ecf533c-ab5f-5504-a4c4-d00160dc7e9f
+		summarizeBy: none
+		sourceColumn: Provider
+
+	partition Provider = m
+		mode: import
+		source =
+				let
+				    Source = if DataFolder = null or Text.Trim(DataFolder) = "" then
+				        Binary.Decompress(Binary.FromText(Text.Combine({
+				        "H4sIAAAAAAAAA1XOTQrCQAyG4X1OMQfIxn9dVwRxU0rBdaipRseMZKLokTyHF7OIiN19PN/mLS3dZMe24QeW3w0DXMldPBRRVBoYYsUXEgsFtRy2FDnD6M9ez7BkPZOdYNzntTqbkktSijDpn3WypJ5g+uOkyo1nmGF94FBxdjIPXdaxY5gjaXZp/ap7WKB8GuENWV58MMEAAAA="
+				        }), BinaryEncoding.Base64), Compression.GZip)
+				    else File.Contents(DataFolder & "Provider.csv"),
+				    Raw = Csv.Document(Source, [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"ProviderKey", Int64.Type}, {"Provider", type text}}, "en-US")
+				    in
+				        Typed
+
+	annotation PBI_ResultType = Table

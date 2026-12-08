@@ -1,0 +1,34 @@
+table Barrier
+	lineageTag: d85f7698-7df7-5a7d-96e3-74edb99104b7
+
+	column BarrierKey
+		dataType: int64
+		isKey
+		isHidden
+		formatString: 0
+		lineageTag: 037fc6a1-0a8c-5480-bfb3-b07ba3065fca
+		summarizeBy: none
+		sourceColumn: BarrierKey
+
+	column Barrier
+		dataType: string
+		lineageTag: d3c1a903-89bb-547a-b207-caf5949815f3
+		summarizeBy: none
+		sourceColumn: Barrier
+
+	partition Barrier = m
+		mode: import
+		source =
+				let
+				    Source = if DataFolder = null or Text.Trim(DataFolder) = "" then
+				        Binary.Decompress(Binary.FromText(Text.Combine({
+				        "H4sIAAAAAAAAA12OPQ7CMAxGd5/CB8jCP3NXEEJwApO6kkUaBzct9Pak7QSL9cnP35MrMhO2E4+uWiKs3Jn8E7VBfvWSWo4Z1u6i+KYRs6ImjphM695n2BSQkVIK4ukRGLbzwtir1VzDzl2Xy9IsBrWI2mfYuxsnEkOJjVpLWTRinEwDSZhFB3dPZIxl5O6PHX/YZOZP+aqTgeELcvOL+9IAAAA="
+				        }), BinaryEncoding.Base64), Compression.GZip)
+				    else File.Contents(DataFolder & "Barrier.csv"),
+				    Raw = Csv.Document(Source, [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"BarrierKey", Int64.Type}, {"Barrier", type text}}, "en-US")
+				    in
+				        Typed
+
+	annotation PBI_ResultType = Table

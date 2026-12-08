@@ -1,0 +1,41 @@
+table Country
+	lineageTag: d8d8c5b8-8c52-5219-a5aa-dd2f5692bb27
+
+	column CountryKey
+		dataType: int64
+		isKey
+		isHidden
+		formatString: 0
+		lineageTag: d3321253-dd01-550a-b29f-5f37d17f994d
+		summarizeBy: none
+		sourceColumn: CountryKey
+
+	column 'ISO Alpha-3'
+		dataType: string
+		lineageTag: 5885c118-4022-5717-b5be-73f635a1eb0a
+		summarizeBy: none
+		sourceColumn: ISO Alpha-3
+
+	column Country
+		dataType: string
+		dataCategory: Country
+		lineageTag: 5b778b13-cc95-5bf6-bc27-211eec305aea
+		summarizeBy: none
+		sourceColumn: Country
+
+	partition Country = m
+		mode: import
+		source =
+				let
+				    Source = if DataFolder = null or Text.Trim(DataFolder) = "" then
+				        Binary.Decompress(Binary.FromText(Text.Combine({
+				        "H4sIAAAAAAAAAzWQy27bMBBF9/wKf8AtYEp+LmlbkhUpiqEH0njH2lOZqEwFFAXX/fpO4mRD4HDIOzNn24/Wu3tGd6TVy0R17xf9I8T2cS0kVJlAuZasN1aLAKqpoMbBO90ZLULm+sFMM2yiHBvqWjNexZypYLLGigW2qsBWW33WYontPkJ1M/4fuU7bs1hhFzVIyF21vYs1dkWGHdmrdn+EnCKqDqjeNedIiTgtEBv7+U8GiEuF2Gl7IiFDJJsSjTWezpPM2PbcX4WcIWlifkP2dJkko+EhhJxjnyXY97adZHwIuUBa5kgdPYKXrIPx9IUrxhLp4DR1Qq6R1gqp191dBFM8RW94IjcQk0T2UqLqR3/hYEesLECeRsgNnS6e7OCJ9whC5M1P5ONfuv7qR9eKYIbntwrPutP3gV0GcxT5DgX5y0PSIIIFCg4venfT3GqJ4pjzg9vkSPpzzGCFQ1nj0Ds/troTwRrV64dpOpMV4RR1U6AerfloEErUr4za3DQXAzSJQtNyDtdCNJX6Nll57WkQ4QxHFX/tpn47c9LiP/qSubk/AgAA"
+				        }), BinaryEncoding.Base64), Compression.GZip)
+				    else File.Contents(DataFolder & "Country.csv"),
+				    Raw = Csv.Document(Source, [Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"CountryKey", Int64.Type}, {"ISO Alpha-3", type text}, {"Country", type text}}, "en-US")
+				    in
+				        Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,51 @@
+table Category
+	lineageTag: 1a6fb551-3090-5e96-8bef-8e0c83a2d60c
+
+	column CategoryKey
+		dataType: int64
+		isKey
+		isHidden
+		formatString: 0
+		lineageTag: dbd2d9f0-98dc-5021-a3f5-6d2dc3cff9da
+		summarizeBy: none
+		sourceColumn: CategoryKey
+
+	column Category
+		dataType: string
+		lineageTag: c1236575-f7b8-5b35-9716-68a4189ddaca
+		summarizeBy: none
+		sourceColumn: Category
+
+	column 'Category Family'
+		dataType: string
+		lineageTag: 7c311207-2b35-53b6-82d8-f17671670b8f
+		summarizeBy: none
+		sourceColumn: Category Family
+
+	hierarchy 'Device Categories'
+		lineageTag: 44120dfc-328c-527b-897d-57c82238fdd6
+
+		level 'Category Family'
+			lineageTag: 96dac209-48e8-5502-9b0c-ba23b32a0c5a
+			column: 'Category Family'
+
+		level Category
+			lineageTag: e6e41063-cc60-5cfe-91b6-5457cc92a611
+			column: Category
+
+	partition Category = m
+		mode: import
+		source =
+				let
+				    Source = if DataFolder = null or Text.Trim(DataFolder) = "" then
+				        Binary.Decompress(Binary.FromText(Text.Combine({
+				        "H4sIAAAAAAAAA41UwW7bMAy95yuEHHpikdhO0vTYpcgytAWCNejOrMzYWmTRkOQO/vvRTVBgdWHvRlCP5OMTyQ1GKti3D9TC5mJ/GGqLlbHtJIE74zW7WU5lU5ncHA152HFF6kqdTNQluUkK3zBG8u1Ml+gL8jPMsRYHTA/MNoCypiijcYUE1fyH/HSSwT1p9hjNGyn2KuCRYnsGhoG4hcSFU+Raaa7qpiuyeTfOKHFWjTNa8rILkyXcm8JEtO9o1FFprMgjTO+a3DCoN5MTSxw5yRTRuEqs6WQF98+PP2fn1/8LuYEtus/KrGFrMaqgPZEby3ALOzRe/K+EjWhhIlWwJx/YSQNXimNJfpLMBebykmz+bwKV05vRNFYlSWBHmNclOwqj4BR25nprlBF/Ib9F+WhIdgkJVGMXMV5kAQ8Uo6XP6iVLeMSqHpiGZCWIWqZhaAiSGwHJWKqyS0+WdPTyaHvl1vBkgv5C8lt44lcjBAeqpHN4akKXV8QK0Tddc2OtpwnssSYZ/9JTng8Pc5rCfqNQawrhfVcHoBnsWeq8WlIeOwZjRBYSIJKqKFIPCJ4uYe+7YfCzoNG5EcYrQfNvEZz9KIMbeKY/XZoKdWlcbxrSNTxXaO3YN6a3F9zFcd6jT6BsDodOnThEP0vgwBhi/+Jlqby0/UnJMji8KFlPVcj9dMW1J9stzcevmfF1yBbwgrpp+pyX8AvFnGnL+vRF8ZU0czwSiYKnLzjLhWLOVe35zKUHWMN3OXVBZHCB7eglyS4HK/etVOvRWczhh+feSfwLpBpNnXcGAAA="
+				        }), BinaryEncoding.Base64), Compression.GZip)
+				    else File.Contents(DataFolder & "Category.csv"),
+				    Raw = Csv.Document(Source, [Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"CategoryKey", Int64.Type}, {"Category", type text}, {"Category Family", type text}}, "en-US")
+				    in
+				        Typed
+
+	annotation PBI_ResultType = Table

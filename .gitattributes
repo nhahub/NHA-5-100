@@ -1,0 +1,2 @@
+# Keep the published originals byte-for-byte on Windows and Linux.
+data/raw/** -text

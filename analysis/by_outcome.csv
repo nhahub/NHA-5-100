@@ -1,0 +1,5 @@
+repair_status,attempts,fixed,end_of_life,repairable,outcome_unknown,barrier_logged,parts_barrier,notes,classified_notes,known_age,median_age,success_rate,end_of_life_rate,barrier_coverage,parts_share_of_logged,age_coverage,note_classification_coverage
+Fixed,226733,226733,0,0,0,0,0,170444,61912,74707,8.0,1.0,0.0,,,0.32949328,0.36323954
+End of life,104321,0,104321,0,0,44182,19104,77371,27454,34074,7.0,0.0,1.0,0.42351971,0.43239328,0.32662647,0.35483579
+Repairable,72504,0,0,72504,0,0,0,63813,24330,29487,7.0,0.0,0.0,,,0.4066948,0.38127027
+Unknown,12724,0,0,0,12724,0,0,4807,1383,895,7.0,0.0,0.0,,,0.07033952,0.28770543

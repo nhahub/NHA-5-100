@@ -1,0 +1,34 @@
+table Fault
+	lineageTag: d3a211ec-55b4-51ee-8088-572de01b3009
+
+	column FaultKey
+		dataType: int64
+		isKey
+		isHidden
+		formatString: 0
+		lineageTag: a0c2a208-0b9c-5003-bcc0-9ae8c495824f
+		summarizeBy: none
+		sourceColumn: FaultKey
+
+	column 'Fault Signal'
+		dataType: string
+		lineageTag: 1c963aaa-73d9-520a-a04e-fc8a519a7a8f
+		summarizeBy: none
+		sourceColumn: Fault Signal
+
+	partition Fault = m
+		mode: import
+		source =
+				let
+				    Source = if DataFolder = null or Text.Trim(DataFolder) = "" then
+				        Binary.Decompress(Binary.FromText(Text.Combine({
+				        "H4sIAAAAAAAAAyWP3WrDMAxG7/UUfgDB5rb7u12gDLaOQdgDqK6amDlSsJWFvP3s9U7f0YcOOtKS7J03PLbB9XEQSuDxlcw4b+7OhZHyEGWAHXZ0TtyQinAwzbDHLuawRPun06zCYnDALulQkZ6L5SVYVIEHfGNqPRs5T1XyiB9MPxUUrukJT1xVEgMld6GJhmZamTI840mrrMZLjr8ML/ipTtQY/D1+6cptJermNoL32IfMLK0fy5xoA7/DXq+2Um5Hi1G2ZQa/x36NFsbbS5Y1FfAH/JaQqJR4jXy5ef4AAN9ldiYBAAA="
+				        }), BinaryEncoding.Base64), Compression.GZip)
+				    else File.Contents(DataFolder & "Fault.csv"),
+				    Raw = Csv.Document(Source, [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"FaultKey", Int64.Type}, {"Fault Signal", type text}}, "en-US")
+				    in
+				        Typed
+
+	annotation PBI_ResultType = Table

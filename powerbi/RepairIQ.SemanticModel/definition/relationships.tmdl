@@ -1,0 +1,36 @@
+relationship cb8cb352-ac5a-5823-a885-8d3e82293c35
+	fromColumn: Repair.AgeKey
+	toColumn: Age.AgeKey
+
+relationship 7606e056-7187-57d1-87f7-47909d6ae853
+	fromColumn: Repair.BarrierKey
+	toColumn: Barrier.BarrierKey
+
+relationship a74ca23f-6243-5aed-9747-b2c73b0f7965
+	fromColumn: Repair.BrandKey
+	toColumn: Brand.BrandKey
+
+relationship fd2263ff-3456-5b4c-9e5c-4bd5b6b6ef29
+	fromColumn: Repair.'Event Date'
+	toColumn: Calendar.Date
+
+relationship 15d22866-9a04-5723-9ce2-e0d776fea6ff
+	fromColumn: Repair.CategoryKey
+	toColumn: Category.CategoryKey
+
+relationship b01e1cac-d349-52fa-947d-8a4a39e24787
+	fromColumn: Repair.CountryKey
+	toColumn: Country.CountryKey
+
+relationship 89ae7679-73c0-5411-9e2d-c41ee7ec028c
+	fromColumn: Repair.FaultKey
+	toColumn: Fault.FaultKey
+
+relationship 32070af5-3c36-553f-863b-27ec8779bc6d
+	fromColumn: Repair.OutcomeKey
+	toColumn: Outcome.OutcomeKey
+
+relationship fc3ddc0e-63d3-55af-b62a-0e62f4c6cc7e
+	fromColumn: Repair.ProviderKey
+	toColumn: Provider.ProviderKey
+

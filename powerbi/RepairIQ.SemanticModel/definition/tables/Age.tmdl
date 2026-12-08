@@ -1,0 +1,35 @@
+table Age
+	lineageTag: 1dfe17cb-0d38-5721-b1cc-bcbd7d258e6c
+
+	column AgeKey
+		dataType: int64
+		isKey
+		isHidden
+		formatString: 0
+		lineageTag: da1c726d-65f7-582f-8f1e-87249ef4e72d
+		summarizeBy: none
+		sourceColumn: AgeKey
+
+	column 'Age Band'
+		dataType: string
+		sortByColumn: AgeKey
+		lineageTag: 8f6f8270-0c83-5275-9fc7-6ecb391b5d4b
+		summarizeBy: none
+		sourceColumn: Age Band
+
+	partition Age = m
+		mode: import
+		source =
+				let
+				    Source = if DataFolder = null or Text.Trim(DataFolder) = "" then
+				        Binary.Decompress(Binary.FromText(Text.Combine({
+				        "H4sIAAAAAAAAA3NMT/VOrdRxTE9VcErMS+Ey1DF41DDZiMtIx84IyDDlMtaxMwUyDA24THTsDMGSBlymQFkDLjOd0LzsvPzyPC4AHytFtkYAAAA="
+				        }), BinaryEncoding.Base64), Compression.GZip)
+				    else File.Contents(DataFolder & "Age.csv"),
+				    Raw = Csv.Document(Source, [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Raw, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(Headers, {{"AgeKey", Int64.Type}, {"Age Band", type text}}, "en-US")
+				    in
+				        Typed
+
+	annotation PBI_ResultType = Table

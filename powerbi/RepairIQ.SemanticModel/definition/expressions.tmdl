@@ -1,0 +1,4 @@
+/// Leave blank to refresh from the embedded snapshot. For external CSVs, use an absolute folder path with a final separator.
+expression DataFolder = "" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=false]
+
+	annotation PBI_ResultType = Text
