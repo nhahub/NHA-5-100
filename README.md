@@ -1,43 +1,75 @@
-# RepairIQ · Electronics Failure & Repair Analytics
+# RepairIQ
 
-RepairIQ analyzes **416,282 community electronics repair attempts** from the Open Repair Alliance's October 2026 release. Across 34 countries and territories, **226,733 attempts were fixed at the event (54.5%)**. The project brings together a reproducible Python pipeline, a Power BI report and semantic model, and 21 decision-oriented findings.
+### Where should repair teams invest in spare parts first?
 
-## Start here
+RepairIQ analyzes community electronics repairs to find where parts are unavailable or too expensive. A five-page Power BI report and a reproducible Python analysis show which device categories to prioritize and how a repair center could measure a pilot.
 
-[Executed Python analysis notebook](notebooks/RepairIQ-Data-Analysis.ipynb)
+[Power BI](#open-the-power-bi-report) · [Python notebook](notebooks/RepairIQ-Data-Analysis.ipynb) · [Presentation](submission/presentation/RepairIQ-Presentation.pdf) · [Infographic](submission/infographic/RepairIQ-Infographic.pdf) · [Project files](submission/README.md)
 
-## Open the report on Windows
+| Repair attempts | Fixed at the event | Places represented |
+| :---: | :---: | :---: |
+| **416,282** | **226,733 (54.5%)** | **34 countries and territories** |
 
-1. Extract the whole ZIP into a new folder and use a current version of Power BI Desktop with PBIP, PBIR and TMDL support.
-2. Open [powerbi/RepairIQ.pbip](powerbi/RepairIQ.pbip), select **Home → Refresh**, and wait for all ten import tables to load. The model contains the data it needs. Keep `DataFolder` empty to use that embedded snapshot.
-3. Check the Executive Overview for **416,282 repair attempts**, **226,733 successful repairs** and **54.5%** success. Then save the project. Use **File → Save as** for a standalone `RepairIQ.pbix`.
-4. If the report still shows blank results, check **Transform data → Repair** for a preview with device rows. Use the [Windows validation notes](docs/Windows-validation.md) and [DAX checks](powerbi/Validation.dax) to pinpoint the refresh or model error.
+![Device & Brand report preview showing vacuum repair outcomes and top named brands](docs/images/device-and-brand.png)
 
-Run `py scripts/configure.py` only when you want the report to refresh from the CSVs on disk instead of the embedded snapshot. To switch back, clear `DataFolder` in **Transform data → Edit parameters** or use a fresh extraction.
+## From repair records to decisions
 
-The selected Cloud workspace ran Linux. The published schemas, Microsoft TMDL parser and pandas evidence have been used to validate the files and data. First refresh, Desktop rendering and DAX execution are Windows acceptance checks. A PBIX is pending those checks.
+```mermaid
+flowchart LR
+    A[Open repair records] --> B[Clean and model with Python]
+    B --> C[Explore in Power BI]
+    C --> D[Prioritize spare-parts actions]
+```
 
-## DEPI presentation and documentation
+The pipeline standardizes the repair records, prepares ten model tables, and embeds them in the Power BI project. The [executed notebook](notebooks/RepairIQ-Data-Analysis.ipynb) shows sample rows, checks data quality, and reproduces five charts and the headline counts.
 
-See the [submission index](submission/README.md) for the presentation, infographic, proposal and technical documentation.
+## The spare-parts decision
 
-## Report pages
+**19,104** recorded end-of-life attempts cited unavailable or expensive parts. Power tools, vacuums and coffee makers accounted for **4,423** of those cases, or **23.2%**. The mix of barriers suggests a different first action for each category.
 
-| Page | What it answers |
+![Reported unavailable versus expensive parts cases across power tools, vacuums, and coffee makers](docs/images/spare-parts-barriers.png)
+
+| Device category | Parts unavailable | Parts too expensive | Proposed first action |
+| --- | ---: | ---: | --- |
+| Power tools | 918 | 691 | Stock commonly needed parts for the pilot. |
+| Vacuums | 742 | 811 | Compare supplier prices for compatible parts. |
+| Coffee makers | 626 | 635 | Test both stock availability and supplier prices. |
+
+Evaluate the proposed pilot by comparing similar baseline and intervention periods. Track **fixes within 30 days**, **parts barriers per 100 eligible attempts**, and **follow-up coverage**. The charts use historical repair records. The pilot has yet to run.
+
+## Explore the five report pages
+
+| Power BI page | Question it answers |
 | --- | --- |
-| Executive Overview | How many attempts were recorded, how often were devices fixed, and how did the volume and outcome mix change? |
-| Device & Brand | Which category and brand cohorts show higher or lower fixed shares, and which have enough attempts for comparison? |
-| Failure & Repair Barriers | Which reasons are documented most often, which involve parts, and what note signals appear in unsuccessful cases? |
-| Maintenance & Decisions | Where were attempts recorded, which categories drive the most end-of-life volume, and where should a pilot start? |
-| Lifecycle & Repairability | How do the known-age distribution and reported outcomes differ across age bands and categories? |
+| Executive Overview | How many repairs were attempted, and how often were devices fixed? |
+| Device & Brand | How do repair volumes and outcomes vary by device category and brand? |
+| Failure & Repair Barriers | Which problems and barriers occur most often in unsuccessful repairs? |
+| Maintenance & Decisions | Which device categories should a repair team target first? |
+| Lifecycle & Repairability | How do repair outcomes differ across reported device ages? |
 
-The report includes filters on each page, a native page navigator, report-page tooltips, date and category hierarchies, and a hidden Category Drill-through page. Use the category bars on Executive Overview for category drill-through. Filters apply within the active page. The report uses a 500-attempt threshold for selected comparison and priority visuals, and shows brands in the top-volume chart once they have at least 25 attempts. The full underlying counts are retained.
+## Open the Power BI report
 
-## Dataset and reproducibility
+1. Download or clone the entire repository. On Windows, open [RepairIQ.pbip](powerbi/RepairIQ.pbip) in Power BI Desktop with PBIP, PBIR and TMDL support.
+2. Select **Home → Refresh**. Keep `DataFolder` empty to use the embedded data snapshot.
+3. Open **Executive Overview** with filters cleared. Check for **416,282 attempts**, **226,733 fixed**, and a **54.5% fixed share**. Use **File → Save as** if you need a standalone `.pbix`.
 
-The official [download listing](https://openrepair.org/open-data/downloads/) describes 416,282 electrical and electronic repair attempts through 31 July 2026. This project includes the exact EEE CSV from the [publisher's repository](https://github.com/openrepair/data/tree/d1b2ab5a7b05c96645f5d4afec7951fc912639e1), its category lookup, schema and source README. Data are attributed to the **Open Repair Alliance and its contributing organizations** under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The cleaned and modeled data are adaptations under the same license.
+Use the [Windows validation guide](docs/Windows-validation.md) if refresh needs troubleshooting. To refresh from a local CSV folder, use `py scripts/configure.py`. Clear `DataFolder` to switch back to the embedded data.
 
-Run these commands in order with Python 3.11+ after installing the dependencies from `requirements.txt`. Rebuilding the model bundles a fresh copy of all ten model CSVs and defaults to the embedded snapshot.
+## Submission files
+
+| Deliverable | Open |
+| --- | --- |
+| Presentation | [PowerPoint](submission/presentation/RepairIQ-Presentation.pptx) · [PDF](submission/presentation/RepairIQ-Presentation.pdf) |
+| Infographic | [PNG](submission/infographic/RepairIQ-Infographic.png) · [PDF](submission/infographic/RepairIQ-Infographic.pdf) |
+| Documentation | [Project documentation](submission/documentation/RepairIQ-Project-Documentation.pdf) · [Data dictionary](docs/Data-dictionary.md) · [DAX measures](docs/DAX-measures.md) |
+| Proposal | [Word](submission/documentation/RepairIQ-Project-Proposal.docx) · [PDF](submission/documentation/RepairIQ-Project-Proposal.pdf) |
+| Analysis | [Python notebook](notebooks/RepairIQ-Data-Analysis.ipynb) · [Business findings](docs/Business-insights.md) · [Analysis outputs](analysis/) |
+
+## Data and reproducibility
+
+The project uses electronics repair records through **31 July 2026** published by the **Open Repair Alliance and its contributing organizations**. The [original dataset](https://openrepair.org/open-data/downloads/) and the project's cleaned and modeled adaptations are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Repair events describe devices brought in and logged by participating organizations. The dataset provides no sales or installed-base denominators for estimating device-wide failure rates.
+
+To rebuild the analysis and the model snapshot, run the following in the repository root with Python 3.11 or later.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -51,17 +83,4 @@ python scripts/report.py
 python scripts/validate.py
 ```
 
-| Location | Contents |
-| --- | --- |
-| [data/raw](data/raw/) | Unmodified official electronics CSV and supporting publisher files |
-| [data/clean](data/clean/) | Cleaned attempt-level CSV and ten model CSVs |
-| [notebooks](notebooks/) | Executed EDA notebook with data previews, five charts and KPI reconciliation |
-| [analysis](analysis/) | Grouped EDA, [executive brief](analysis/Executive-brief.png), quality audit, barrier Pareto and reference KPIs |
-| [powerbi](powerbi/) | PBIP, PBIR, TMDL, reusable theme and Desktop validation query |
-| [docs/Data-dictionary.md](docs/Data-dictionary.md) | Field definitions, transformations, modeling decisions and limitations |
-| [docs/DAX-measures.md](docs/DAX-measures.md) | Reusable measures, descriptions and expressions |
-| [docs/Business-insights.md](docs/Business-insights.md) | 21 findings with numerical evidence, implications, actions and limitations |
-
-Repair events reflect devices that participants brought in and providers logged. The data have no installed-base or sales denominator. Estimated age at repair, product lifespan and measured sustainability outcomes are different quantities.
-
-The bundled Power BI base theme comes from the [public PBIR sample](https://github.com/FabricTools/pbir-samples/tree/main/powerbi-desktop-samples/Regional%20Sales%20Sample.Report) with its [license](powerbi/Base-theme-license.txt).
+The Power BI base theme comes from the [public PBIR sample](https://github.com/FabricTools/pbir-samples/tree/main/powerbi-desktop-samples/Regional%20Sales%20Sample.Report). See its [license](powerbi/Base-theme-license.txt).
