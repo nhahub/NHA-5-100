@@ -4,7 +4,7 @@ RepairIQ analyzes **416,282 community electronics repair attempts** from the Ope
 
 ## Start here
 
-[دليل فتح الملفات والتسليم بالعربي](START-HERE-AR.md) · [Executed Python analysis notebook](notebooks/RepairIQ-Data-Analysis.ipynb)
+[Executed Python analysis notebook](notebooks/RepairIQ-Data-Analysis.ipynb)
 
 ## Open the report on Windows
 
@@ -19,7 +19,7 @@ The selected Cloud workspace ran Linux. The published schemas, Microsoft TMDL pa
 
 ## DEPI presentation and documentation
 
-See the [submission index](submission/README.md) for the presentation, Arabic speaker notes, infographic, proposal, technical documentation and Windows PBIX save guide.
+See the [submission index](submission/README.md) for the presentation, infographic, proposal and technical documentation.
 
 ## Report pages
 
