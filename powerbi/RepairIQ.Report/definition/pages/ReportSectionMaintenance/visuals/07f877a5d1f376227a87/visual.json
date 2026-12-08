@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
   "name": "07f877a5d1f376227a87",
   "visual": {
-    "visualType": "tableEx",
+    "visualType": "barChart",
     "query": {
       "queryState": {
-        "Values": {
+        "Category": {
           "projections": [
             {
               "field": {
@@ -19,9 +19,12 @@
                 }
               },
               "queryRef": "Category.Category",
-              "active": true,
-              "displayName": "Category"
-            },
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
             {
               "field": {
                 "Measure": {
@@ -33,9 +36,12 @@
                   "Property": "End of life"
                 }
               },
-              "queryRef": "Repair.End of life",
-              "displayName": "End of life"
-            },
+              "queryRef": "Repair.End of life"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
             {
               "field": {
                 "Measure": {
@@ -47,8 +53,7 @@
                   "Property": "End-of-life rate"
                 }
               },
-              "queryRef": "Repair.End-of-life rate",
-              "displayName": "EOL rate"
+              "queryRef": "Repair.End-of-life rate"
             },
             {
               "field": {
@@ -61,8 +66,7 @@
                   "Property": "Share of selected end-of-life"
                 }
               },
-              "queryRef": "Repair.Share of selected end-of-life",
-              "displayName": "EOL share"
+              "queryRef": "Repair.Share of selected end-of-life"
             },
             {
               "field": {
@@ -75,8 +79,7 @@
                   "Property": "Parts barriers"
                 }
               },
-              "queryRef": "Repair.Parts barriers",
-              "displayName": "Parts barriers"
+              "queryRef": "Repair.Parts barriers"
             }
           ]
         }
@@ -100,26 +103,15 @@
       }
     },
     "objects": {
-      "columnHeaders": [
+      "categoryAxis": [
         {
           "properties": {
-            "fontColor": {
+            "labelColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#4CDBED'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#112238'"
+                      "Value": "'#9DB1C8'"
                     }
                   }
                 }
@@ -128,62 +120,36 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11L"
+                  "Value": "10L"
                 }
               }
             },
-            "bold": {
+            "showAxisTitle": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
+                }
+              }
+            },
+            "axisType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Categorical'"
                 }
               }
             }
           }
         }
       ],
-      "values": [
+      "valueAxis": [
         {
           "properties": {
-            "fontColorPrimary": {
+            "labelColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#EAF3FC'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontColorSecondary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#EAF3FC'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColorPrimary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#112238'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColorSecondary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#152B43'"
+                      "Value": "'#9DB1C8'"
                     }
                   }
                 }
@@ -192,24 +158,18 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "grid": [
-        {
-          "properties": {
-            "gridHorizontal": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
+                  "Value": "10L"
                 }
               }
             },
-            "gridHorizontalColor": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "gridlineColor": {
               "solid": {
                 "color": {
                   "expr": {
@@ -220,30 +180,103 @@
                 }
               }
             },
-            "gridVertical": {
+            "gridlineShow": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "rowPadding": {
-              "expr": {
-                "Literal": {
-                  "Value": "5L"
+                  "Value": "true"
                 }
               }
             }
           }
         }
       ],
-      "total": [
+      "legend": [
         {
           "properties": {
-            "totals": {
+            "show": {
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
+              }
+            },
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#9DB1C8'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EAF3FC'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFB25B'"
+                    }
+                  }
                 }
               }
             }

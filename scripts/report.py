@@ -270,26 +270,6 @@ class Page:
         return self.visual(key, kind, pos, title, q(roles, sort if sort else None if drill else values[0], asc),
                            formatting, filters=filters, tip=tip, mode=drill)
 
-    def table(self, key, pos, title, columns, sort_name, filters=(), rows=None):
-        projections = [(measure(f) if isinstance(f, str) else f, label) for f, label in columns]
-        roles = {"Values": projections}
-        if rows:
-            roles["Rows"] = rows
-        formatting = objects({
-            "columnHeaders": {"fontColor": CYAN, "backColor": PANEL, "fontSize": 11, "bold": True},
-            "values": {"fontColorPrimary": INK, "fontColorSecondary": INK,
-                       "backColorPrimary": PANEL, "backColorSecondary": "#152B43", "fontSize": 11},
-            "grid": {"gridHorizontal": True, "gridHorizontalColor": LINE, "gridVertical": False, "rowPadding": 5},
-            "total": {"totals": False},
-        })
-        if rows:
-            formatting.pop("total")
-            formatting.update(objects({"rowHeaders": {"fontColor": INK, "backColor": PANEL, "fontSize": 11,
-                                                       "showExpandCollapseButtons": True},
-                                       "subTotals": {"rowSubtotals": False, "columnSubtotals": False}}))
-        return self.visual(key, "pivotTable" if rows else "tableEx", pos, title, q(roles, measure(sort_name)),
-                           formatting, filters=filters, mode=bool(rows))
-
     def cross_filter(self, source, *targets):
         names = {key: visual["name"] for key, visual in self.visuals}
         interactions = self.meta.setdefault("visualInteractions", [])
@@ -350,11 +330,11 @@ def create_pages():
     device.chart("brand-volume", "barChart", (730, 328, 684, 268), "Named brands · top 10, minimum 25 attempts",
                  BRAND, ["Attempts"], color=BLUE, filters=[TOP_BRANDS, exclude(BRAND, ["Unknown"])],
                  tip=True)
-    device.table("category-brand", (26, 612, 1388, 244),
-                 "Category and brand detail · cohorts with 500+ attempts",
-                 [("Attempts", "Attempts"), ("Fixed", "Fixed"), ("Eligible success rate", "Success rate"),
-                  ("End-of-life rate", "End-of-life rate"), ("Repairable", "Repairable")],
-                 "Attempts", rows=[CATEGORY, BRAND], filters=[compare(measure("Attempts"), 2, 500)])
+    device.chart("category-brand", "barChart", (26, 612, 1388, 244),
+                 "Attempts by category · drill to brand · 500+ attempts",
+                 [CATEGORY, BRAND], ["Attempts"], color=BLUE, drill=True,
+                 filters=[compare(measure("Attempts"), 2, 500)],
+                 tooltips=["Fixed", "Eligible success rate", "End-of-life rate", "Repairable"])
 
     barriers = Page("ReportSectionBarriers", "Failure & Repair Barriers")
     barriers.header("Understand documented obstacles and review recurring mentions in repair notes.",
@@ -391,10 +371,11 @@ def create_pages():
     )
     maintenance.chart("geography", "barChart", (891, 328, 523, 294), "Highest-volume countries and territories",
                       COUNTRY, ["Attempts"], filters=[TOP_COUNTRIES], tip=True)
-    maintenance.table("priority", (26, 636, 849, 209), "Priority categories · ranked by end-of-life volume",
-                      [(CATEGORY, "Category"), ("End of life", "End of life"), ("End-of-life rate", "EOL rate"),
-                       ("Share of selected end-of-life", "EOL share"), ("Parts barriers", "Parts barriers")],
-                      "End of life", filters=[ranked("Priority end-of-life rank", 8)])
+    maintenance.chart("priority", "barChart", (26, 636, 849, 209),
+                      "Priority categories · ranked by end-of-life volume",
+                      CATEGORY, ["End of life"], color=ORANGE,
+                      filters=[ranked("Priority end-of-life rank", 8)],
+                      tooltips=["End-of-life rate", "Share of selected end-of-life", "Parts barriers"])
     maintenance.chart("period", "lineChart", (891, 636, 523, 209), "Annual end-of-life and repairable volumes",
                       YEAR, ["End of life", "Repairable"], ORANGE, sort=YEAR, asc=True)
     maintenance.text("decision", (26, 849, 1388, 20), [
@@ -410,10 +391,11 @@ def create_pages():
     lifecycle.chart("age-success", "lineChart", (837, 328, 577, 276), "Repair success by reported age band",
                     AGE, ["Success rate"], filters=[KNOWN_AGE], sort=AGE, asc=True, percent=True,
                     tooltips=["Known age", "End-of-life rate"])
-    lifecycle.table("age-categories", (26, 620, 795, 236), "Repairability by category and age · 500+ known-age attempts",
-                    [("Known age", "Known age"), ("Median age", "Median years"), ("Eligible success rate", "Success rate"),
-                     ("End-of-life rate", "EOL rate")], "Known age",
-                    rows=[CATEGORY, AGE], filters=[KNOWN_AGE, compare(measure("Known age"), 2, 500)])
+    lifecycle.chart("age-categories", "barChart", (26, 620, 795, 236),
+                    "Known-age attempts by category · drill to age band · 500+ attempts",
+                    [CATEGORY, AGE], ["Known age"], drill=True,
+                    filters=[KNOWN_AGE, compare(measure("Known age"), 2, 500)],
+                    tooltips=["Median age", "Eligible success rate", "End-of-life rate"])
     lifecycle.text("design", (837, 620, 577, 236), [
         ("Design for serviceability", 15, INK, True),
         ("Make batteries, switches and drive components replaceable. Publish disassembly instructions and keep common spares available.", 12, MUTED, False),

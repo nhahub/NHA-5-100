@@ -2,70 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
   "name": "d49eb5873491a2a60358",
   "visual": {
-    "visualType": "pivotTable",
+    "visualType": "barChart",
     "query": {
       "queryState": {
-        "Values": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Repair"
-                    }
-                  },
-                  "Property": "Known age"
-                }
-              },
-              "queryRef": "Repair.Known age",
-              "displayName": "Known age"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Repair"
-                    }
-                  },
-                  "Property": "Median age"
-                }
-              },
-              "queryRef": "Repair.Median age",
-              "displayName": "Median years"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Repair"
-                    }
-                  },
-                  "Property": "Eligible success rate"
-                }
-              },
-              "queryRef": "Repair.Eligible success rate",
-              "displayName": "Success rate"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Repair"
-                    }
-                  },
-                  "Property": "End-of-life rate"
-                }
-              },
-              "queryRef": "Repair.End-of-life rate",
-              "displayName": "EOL rate"
-            }
-          ]
-        },
-        "Rows": {
+        "Category": {
           "projections": [
             {
               "field": {
@@ -96,47 +36,79 @@
               "active": true
             }
           ]
-        }
-      },
-      "sortDefinition": {
-        "sort": [
-          {
-            "field": {
-              "Measure": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "Repair"
-                  }
-                },
-                "Property": "Known age"
-              }
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Repair"
+                    }
+                  },
+                  "Property": "Known age"
+                }
+              },
+              "queryRef": "Repair.Known age"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Repair"
+                    }
+                  },
+                  "Property": "Median age"
+                }
+              },
+              "queryRef": "Repair.Median age"
             },
-            "direction": "Descending"
-          }
-        ]
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Repair"
+                    }
+                  },
+                  "Property": "Eligible success rate"
+                }
+              },
+              "queryRef": "Repair.Eligible success rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Repair"
+                    }
+                  },
+                  "Property": "End-of-life rate"
+                }
+              },
+              "queryRef": "Repair.End-of-life rate"
+            }
+          ]
+        }
       }
     },
     "objects": {
-      "columnHeaders": [
+      "categoryAxis": [
         {
           "properties": {
-            "fontColor": {
+            "labelColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#4CDBED'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#112238'"
+                      "Value": "'#9DB1C8'"
                     }
                   }
                 }
@@ -145,62 +117,36 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11L"
+                  "Value": "10L"
                 }
               }
             },
-            "bold": {
+            "showAxisTitle": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
+                }
+              }
+            },
+            "axisType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Categorical'"
                 }
               }
             }
           }
         }
       ],
-      "values": [
+      "valueAxis": [
         {
           "properties": {
-            "fontColorPrimary": {
+            "labelColor": {
               "solid": {
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#EAF3FC'"
-                    }
-                  }
-                }
-              }
-            },
-            "fontColorSecondary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#EAF3FC'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColorPrimary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#112238'"
-                    }
-                  }
-                }
-              }
-            },
-            "backColorSecondary": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#152B43'"
+                      "Value": "'#9DB1C8'"
                     }
                   }
                 }
@@ -209,24 +155,18 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11L"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "grid": [
-        {
-          "properties": {
-            "gridHorizontal": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
+                  "Value": "10L"
                 }
               }
             },
-            "gridHorizontalColor": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "gridlineColor": {
               "solid": {
                 "color": {
                   "expr": {
@@ -237,27 +177,72 @@
                 }
               }
             },
-            "gridVertical": {
+            "gridlineShow": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "rowPadding": {
-              "expr": {
-                "Literal": {
-                  "Value": "5L"
+                  "Value": "true"
                 }
               }
             }
           }
         }
       ],
-      "rowHeaders": [
+      "legend": [
         {
           "properties": {
-            "fontColor": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top'"
+                }
+              }
+            },
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#9DB1C8'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
               "solid": {
                 "color": {
                   "expr": {
@@ -268,48 +253,27 @@
                 }
               }
             },
-            "backColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "Literal": {
-                      "Value": "'#112238'"
-                    }
-                  }
-                }
-              }
-            },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11L"
-                }
-              }
-            },
-            "showExpandCollapseButtons": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
+                  "Value": "10L"
                 }
               }
             }
           }
         }
       ],
-      "subTotals": [
+      "dataPoint": [
         {
           "properties": {
-            "rowSubtotals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "columnSubtotals": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#4CDBED'"
+                    }
+                  }
                 }
               }
             }
@@ -331,7 +295,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Repairability by category and age · 500+ known-age attempts'"
+                  "Value": "'Known-age attempts by category · drill to age band · 500+ attempts'"
                 }
               }
             },
@@ -456,7 +420,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Repairability by category and age · 500+ known-age attempts'"
+                  "Value": "'Known-age attempts by category · drill to age band · 500+ attempts'"
                 }
               }
             }
